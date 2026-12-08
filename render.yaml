@@ -1,0 +1,10 @@
+services:
+  - type: web
+    runtime: static
+    name: airport-delay-dashboard
+    rootDir: Milestone-5
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

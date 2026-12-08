@@ -28,6 +28,10 @@ The development server and production build were checked on Windows. Other opera
 
 To check that the airport lists and required chapter data agree, run `node --test scripts/dashboard.test.mjs` from the dashboard folder.
 
+## Deploy on Render
+
+Create a Blueprint in Render and connect this repository's `main` branch. The root `render.yaml` configures the static site build and publish directory. After the initial Blueprint setup, changes under `Milestone-5` pushed to `main` automatically trigger deployments.
+
 ## AI Disclosure (Milestone 5)
 
 ### Models used and by whom
